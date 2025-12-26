@@ -24,7 +24,7 @@ body,
   background: #f5f7fa;
 }
 
-/* Keep outlined fields green on focus for better feedback. */
+
 .v-field--variant-outlined.v-field--focused .v-field__outline__start,
 .v-field--variant-outlined.v-field--focused .v-field__outline__notch,
 .v-field--variant-outlined.v-field--focused .v-field__outline__end {

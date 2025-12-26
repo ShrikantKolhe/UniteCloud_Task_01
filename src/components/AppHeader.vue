@@ -6,7 +6,15 @@
     height="72"
     class="border-b border-gray-200 px-4"
   >
+    <v-toolbar-title class="text-lg font-semibold text-[#2366a2]">UniteCloud</v-toolbar-title>
+
+    <div class="ml-6 flex items-center gap-2">
+      <v-btn variant="text" to="/company-details">Company</v-btn>
+      <v-btn variant="text" to="/students">Charts</v-btn>
+    </div>
+
     <v-spacer />
+
     <v-btn
       variant="outlined"
       rounded="pill"
@@ -16,7 +24,3 @@
     </v-btn>
   </v-app-bar>
 </template>
-
-<script setup>
-// No logic needed for static header
-</script>

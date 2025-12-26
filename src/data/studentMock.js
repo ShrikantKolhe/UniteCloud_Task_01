@@ -1,0 +1,31 @@
+// Centralized mock data for student charts
+export default {
+  grades: { Shrikant: 40, Akanksha: 55, Shreya: 30, Sanket: 10, Shyam: 5 },
+  genders: { Male: 80, Female: 60, Other: 5 },
+  months: [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ],
+  scores: [72, 78, 81, 85, 88, 90, 92, 95, 97, 99, 100, 98],
+  radarLabels: ["Math", "Science", "English", "Arts", "Sports", "Coding"],
+  radarData: [80, 75, 85, 60, 90, 70],
+  bubbleData: [
+    { x: 65, y: 80, r: 8 },
+    { x: 72, y: 85, r: 12 },
+    { x: 88, y: 90, r: 18 },
+    { x: 55, y: 60, r: 6 },
+    { x: 95, y: 98, r: 22 },
+  ],
+  polarLabels: ["Math", "Science", "English", "History", "PE", "Art"],
+  polarData: [75, 82, 78, 65, 90, 70],
+};
